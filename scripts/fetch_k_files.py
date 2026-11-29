@@ -34,10 +34,10 @@ SEVENZIP_PATHS = [
     "/c/Program Files/7-Zip/7z.exe",      # Git Bash
 ]
 
-SUPABASE_HOST = "aws-1-ap-northeast-1.pooler.supabase.com"
-SUPABASE_PORT = 5432
+SUPABASE_HOST = "aws-0-ap-northeast-1.pooler.supabase.com"
+SUPABASE_PORT = 6543
 SUPABASE_DB   = "postgres"
-SUPABASE_USER = "postgres.xapywturbedupxdcbkfg"
+SUPABASE_USER = "postgres.fpyaywnzwfnrgbklpjwi"
 SUPABASE_PASS = os.environ.get("SUPABASE_PASS", "")
 
 STADIUM_MAP = {str(i).zfill(2): i for i in range(1, 25)}
