@@ -27,7 +27,7 @@ def get_supabase_engine():
         db   = st.secrets["SUPABASE_DB"]
         user = st.secrets["SUPABASE_USER"]
         pw   = st.secrets["SUPABASE_PASS"]
-        url  = f"postgresql+psycopg2://{user}:{pw}@{host}:5432/{db}"
+        url  = f"postgresql+psycopg2://{user}:{pw}@{host}:6543/{db}"
         engine = create_engine(url, pool_pre_ping=True)
         with engine.connect() as c:
             c.execute(text("SELECT 1"))
